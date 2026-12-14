@@ -1,4 +1,5 @@
 import { VIDEO_SOLUTIONS } from "./videoSolutions";
+
 const phaseInfo = [
   ["Programming Fundamentals", 1, 5],
   ["Arrays", 6, 17],
@@ -12,11 +13,11 @@ const phaseInfo = [
 ];
 
 const topics = [
-  "Pattern printing",
-  "Prime numbers and conditions",
   "Reverse a number",
   "Functions and factorial",
+  "Prime numbers and conditions",
   "Fibonacci sequence",
+  "Pattern printing",
   "Array traversal",
   "Second largest element",
   "Frequency counting",
@@ -65,11 +66,11 @@ const topics = [
 ];
 
 const problems = [
-  "Print a triangle pattern",
-  "Check whether a number is prime",
   "Reverse digits of a number",
   "Calculate factorial",
+  "Check whether a number is prime",
   "Print first N Fibonacci numbers",
+  "Print a triangle pattern",
   "Find largest array element",
   "Find second-largest distinct value",
   "Count element frequencies",
@@ -118,17 +119,15 @@ const problems = [
   "Flood Fill",
 ];
 
-// Direct links to the main daily problems
-// GFG is used for basic programming questions.
-// LeetCode is used for most DSA problems.
-
 const problemUrls = [
-  "https://www.geeksforgeeks.org/problems/triangle-pattern-1661718455/1",
-  "https://www.geeksforgeeks.org/problems/prime-number2314/1",
+  // Days 1–5: Programming Fundamentals
   "https://www.geeksforgeeks.org/problems/reverse-digit0316/1",
   "https://www.geeksforgeeks.org/problems/factorial5739/1",
+  "https://www.geeksforgeeks.org/problems/prime-number2314/1",
   "https://www.geeksforgeeks.org/problems/print-first-n-fibonacci-numbers/0",
+  "https://www.geeksforgeeks.org/problems/triangle-pattern-1661718455/1",
 
+  // Days 6–17: Arrays
   "https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1",
   "https://www.geeksforgeeks.org/problems/second-largest3735/1",
   "https://leetcode.com/problems/majority-element/",
@@ -144,145 +143,115 @@ const problemUrls = [
   "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
   "https://leetcode.com/problems/product-of-array-except-self/",
 
+  // Strings
   "https://leetcode.com/problems/reverse-string/",
   "https://leetcode.com/problems/valid-palindrome/",
   "https://leetcode.com/problems/valid-anagram/",
   "https://leetcode.com/problems/reverse-vowels-of-a-string/",
   "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
 
+  // Linked List
   "https://leetcode.com/problems/middle-of-the-linked-list/",
   "https://leetcode.com/problems/reverse-linked-list/",
   "https://leetcode.com/problems/linked-list-cycle/",
   "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
   "https://leetcode.com/problems/merge-two-sorted-lists/",
 
+  // Stack and Queue
   "https://leetcode.com/problems/valid-parentheses/",
   "https://leetcode.com/problems/next-greater-element-i/",
   "https://leetcode.com/problems/min-stack/",
   "https://leetcode.com/problems/implement-queue-using-stacks/",
   "https://leetcode.com/problems/number-of-recent-calls/",
 
+  // Recursion and Backtracking
   "https://leetcode.com/problems/power-of-two/",
   "https://www.geeksforgeeks.org/problems/sum-of-array-elements-using-recursion/1",
   "https://leetcode.com/problems/subsets/",
   "https://leetcode.com/problems/permutations/",
   "https://leetcode.com/problems/generate-parentheses/",
 
+  // Binary Search
   "https://leetcode.com/problems/binary-search/",
   "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
   "https://leetcode.com/problems/search-in-rotated-sorted-array/",
   "https://leetcode.com/problems/koko-eating-bananas/",
   "https://leetcode.com/problems/find-peak-element/",
 
+  // Trees
   "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
   "https://leetcode.com/problems/binary-tree-inorder-traversal/",
   "https://leetcode.com/problems/same-tree/",
   "https://leetcode.com/problems/invert-binary-tree/",
 
+  // Graphs
   "https://leetcode.com/problems/find-center-of-star-graph/",
   "https://leetcode.com/problems/number-of-provinces/",
   "https://leetcode.com/problems/flood-fill/",
 ];
-
 // Similar problem bank
 // Each question has its own direct coding-platform URL.
 
 const similarProblemSets = [
-  // Day 1
-  [
-    [
-      "Square Pattern",
-      "https://www.geeksforgeeks.org/problems/square-pattern/1",
-    ],
-    [
-       "Pyramid Pattern",
-    "https://www.geeksforgeeks.org/dsa/program-to-print-full-pyramid-pattern-star-pattern/",
-    ],
-    [
-      "Diamond Pattern",
-      "https://www.geeksforgeeks.org/problems/pattern/1",
-    ],
-  ],
-
-  // Day 2
-  [
-    ["Palindrome Number", "https://leetcode.com/problems/palindrome-number/"],
-    ["Power of Three", "https://leetcode.com/problems/power-of-three/"],
-    ["Add Digits", "https://leetcode.com/problems/add-digits/"],
-  ],
-
-  // Day 3
+  // Day 1 - Reverse digits of a number
   [
     ["Reverse Integer", "https://leetcode.com/problems/reverse-integer/"],
     ["Palindrome Number", "https://leetcode.com/problems/palindrome-number/"],
     ["Add Digits", "https://leetcode.com/problems/add-digits/"],
   ],
 
-  // Day 4
+  // Day 2 - Calculate factorial
   [
     ["Fibonacci Number", "https://leetcode.com/problems/fibonacci-number/"],
     ["Climbing Stairs", "https://leetcode.com/problems/climbing-stairs/"],
     ["Pow(x, n)", "https://leetcode.com/problems/powx-n/"],
   ],
 
-  // Day 5
+  // Day 3 - Check whether a number is prime
+  [
+    ["Palindrome Number", "https://leetcode.com/problems/palindrome-number/"],
+    ["Power of Three", "https://leetcode.com/problems/power-of-three/"],
+    ["Add Digits", "https://leetcode.com/problems/add-digits/"],
+  ],
+
+  // Day 4 - Print first N Fibonacci numbers
   [
     ["Fibonacci Number", "https://leetcode.com/problems/fibonacci-number/"],
     ["Climbing Stairs", "https://leetcode.com/problems/climbing-stairs/"],
-    [
-      "N-th Fibonacci Number",
-      "https://www.geeksforgeeks.org/problems/nth-fibonacci-number/1",
-    ],
+    ["N-th Fibonacci Number", "https://www.geeksforgeeks.org/problems/nth-fibonacci-number/1"],
+  ],
+
+  // Day 5 - Print a triangle pattern
+  [
+    ["Square Pattern", "https://www.geeksforgeeks.org/problems/square-pattern/1"],
+    ["Pyramid Pattern", "https://www.geeksforgeeks.org/dsa/program-to-print-full-pyramid-pattern-star-pattern/"],
+    ["Diamond Pattern", "https://www.geeksforgeeks.org/problems/pattern/1"],
   ],
 
   // Day 6
   [
-    [
-      "Maximum and Minimum Element",
-      "https://www.geeksforgeeks.org/problems/maximum-and-minimum-element-in-an-array/1",
-    ],
-    [
-      "Third Maximum Number",
-      "https://leetcode.com/problems/third-maximum-number/",
-    ],
-    [
-      "Largest Number At Least Twice",
-      "https://leetcode.com/problems/largest-number-at-least-twice-of-others/",
-    ],
+    ["Maximum and Minimum Element", "https://www.geeksforgeeks.org/problems/maximum-and-minimum-element-in-an-array/1"],
+    ["Third Maximum Number", "https://leetcode.com/problems/third-maximum-number/"],
+    ["Largest Number At Least Twice", "https://leetcode.com/problems/largest-number-at-least-twice-of-others/"],
   ],
 
   // Day 7
   [
-    [
-      "Third Maximum Number",
-      "https://leetcode.com/problems/third-maximum-number/",
-    ],
-    [
-      "Largest Number At Least Twice",
-      "https://leetcode.com/problems/largest-number-at-least-twice-of-others/",
-    ],
-    [
-      "Maximum Product of Three Numbers",
-      "https://leetcode.com/problems/maximum-product-of-three-numbers/",
-    ],
+    ["Third Maximum Number", "https://leetcode.com/problems/third-maximum-number/"],
+    ["Largest Number At Least Twice", "https://leetcode.com/problems/largest-number-at-least-twice-of-others/"],
+    ["Maximum Product of Three Numbers", "https://leetcode.com/problems/maximum-product-of-three-numbers/"],
   ],
 
   // Day 8
   [
     ["Majority Element", "https://leetcode.com/problems/majority-element/"],
     ["Single Number", "https://leetcode.com/problems/single-number/"],
-    [
-      "Top K Frequent Elements",
-      "https://leetcode.com/problems/top-k-frequent-elements/",
-    ],
+    ["Top K Frequent Elements", "https://leetcode.com/problems/top-k-frequent-elements/"],
   ],
 
   // Day 9
   [
-    [
-      "Two Sum II",
-      "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
-    ],
+    ["Two Sum II", "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"],
     ["3Sum", "https://leetcode.com/problems/3sum/"],
     ["Four Sum", "https://leetcode.com/problems/4sum/"],
   ],
@@ -290,14 +259,8 @@ const similarProblemSets = [
   // Day 10
   [
     ["3Sum", "https://leetcode.com/problems/3sum/"],
-    [
-      "Container With Most Water",
-      "https://leetcode.com/problems/container-with-most-water/",
-    ],
-    [
-      "Squares of a Sorted Array",
-      "https://leetcode.com/problems/squares-of-a-sorted-array/",
-    ],
+    ["Container With Most Water", "https://leetcode.com/problems/container-with-most-water/"],
+    ["Squares of a Sorted Array", "https://leetcode.com/problems/squares-of-a-sorted-array/"],
   ],
 
   // Day 11
@@ -309,65 +272,35 @@ const similarProblemSets = [
 
   // Day 12
   [
-    [
-      "Maximum Average Subarray I",
-      "https://leetcode.com/problems/maximum-average-subarray-i/",
-    ],
-    [
-      "Minimum Size Subarray Sum",
-      "https://leetcode.com/problems/minimum-size-subarray-sum/",
-    ],
-    [
-      "Max Consecutive Ones III",
-      "https://leetcode.com/problems/max-consecutive-ones-iii/",
-    ],
+    ["Maximum Average Subarray I", "https://leetcode.com/problems/maximum-average-subarray-i/"],
+    ["Minimum Size Subarray Sum", "https://leetcode.com/problems/minimum-size-subarray-sum/"],
+    ["Max Consecutive Ones III", "https://leetcode.com/problems/max-consecutive-ones-iii/"],
   ],
 
   // Day 13
   [
-    [
-      "Subarray Sum Equals K",
-      "https://leetcode.com/problems/subarray-sum-equals-k/",
-    ],
+    ["Subarray Sum Equals K", "https://leetcode.com/problems/subarray-sum-equals-k/"],
     ["Pivot Index", "https://leetcode.com/problems/find-pivot-index/"],
-    [
-      "Range Sum Query 2D",
-      "https://leetcode.com/problems/range-sum-query-2d-immutable/",
-    ],
+    ["Range Sum Query 2D", "https://leetcode.com/problems/range-sum-query-2d-immutable/"],
   ],
 
   // Day 14
   [
-    [
-      "Maximum Product Subarray",
-      "https://leetcode.com/problems/maximum-product-subarray/",
-    ],
-    [
-      "Maximum Sum Circular Subarray",
-      "https://leetcode.com/problems/maximum-sum-circular-subarray/",
-    ],
-    [
-      "Best Time to Buy and Sell Stock",
-      "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
-    ],
+    ["Maximum Product Subarray", "https://leetcode.com/problems/maximum-product-subarray/"],
+    ["Maximum Sum Circular Subarray", "https://leetcode.com/problems/maximum-sum-circular-subarray/"],
+    ["Best Time to Buy and Sell Stock", "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"],
   ],
 
   // Day 15
   [
     ["Insert Interval", "https://leetcode.com/problems/insert-interval/"],
-    [
-      "Non-overlapping Intervals",
-      "https://leetcode.com/problems/non-overlapping-intervals/",
-    ],
+    ["Non-overlapping Intervals", "https://leetcode.com/problems/non-overlapping-intervals/"],
     ["Meeting Rooms", "https://leetcode.com/problems/meeting-rooms/"],
   ],
 
   // Day 16
   [
-    [
-      "Search a 2D Matrix II",
-      "https://leetcode.com/problems/search-a-2d-matrix-ii/",
-    ],
+    ["Search a 2D Matrix II", "https://leetcode.com/problems/search-a-2d-matrix-ii/"],
     ["Set Matrix Zeroes", "https://leetcode.com/problems/set-matrix-zeroes/"],
     ["Rotate Image", "https://leetcode.com/problems/rotate-image/"],
   ],
@@ -381,69 +314,36 @@ const similarProblemSets = [
 
   // Day 18
   [
-    [
-      "Best Time to Buy and Sell Stock II",
-      "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
-    ],
-    [
-      "Stock with Cooldown",
-      "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
-    ],
-    [
-      "Stock with Transaction Fee",
-      "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
-    ],
+    ["Best Time to Buy and Sell Stock II", "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"],
+    ["Stock with Cooldown", "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/"],
+    ["Stock with Transaction Fee", "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/"],
   ],
 
   // Day 19
   [
-    [
-      "Maximum Product Subarray",
-      "https://leetcode.com/problems/maximum-product-subarray/",
-    ],
-    [
-      "Subarray Sum Equals K",
-      "https://leetcode.com/problems/subarray-sum-equals-k/",
-    ],
-    [
-      "Maximum Sum Circular Subarray",
-      "https://leetcode.com/problems/maximum-sum-circular-subarray/",
-    ],
+    ["Maximum Product Subarray", "https://leetcode.com/problems/maximum-product-subarray/"],
+    ["Subarray Sum Equals K", "https://leetcode.com/problems/subarray-sum-equals-k/"],
+    ["Maximum Sum Circular Subarray", "https://leetcode.com/problems/maximum-sum-circular-subarray/"],
   ],
 
   // Day 20
   [
-    [
-      "Reverse Words in a String",
-      "https://leetcode.com/problems/reverse-words-in-a-string/",
-    ],
+    ["Reverse Words in a String", "https://leetcode.com/problems/reverse-words-in-a-string/"],
     ["Reverse String II", "https://leetcode.com/problems/reverse-string-ii/"],
     ["Valid Anagram", "https://leetcode.com/problems/valid-anagram/"],
   ],
 
   // Day 21
   [
-    [
-      "Valid Palindrome II",
-      "https://leetcode.com/problems/valid-palindrome-ii/",
-    ],
-    [
-      "Palindrome Linked List",
-      "https://leetcode.com/problems/palindrome-linked-list/",
-    ],
-    [
-      "Longest Palindromic Substring",
-      "https://leetcode.com/problems/longest-palindromic-substring/",
-    ],
+    ["Valid Palindrome II", "https://leetcode.com/problems/valid-palindrome-ii/"],
+    ["Palindrome Linked List", "https://leetcode.com/problems/palindrome-linked-list/"],
+    ["Longest Palindromic Substring", "https://leetcode.com/problems/longest-palindromic-substring/"],
   ],
 
   // Day 22
   [
     ["Group Anagrams", "https://leetcode.com/problems/group-anagrams/"],
-    [
-      "Find All Anagrams in a String",
-      "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
-    ],
+    ["Find All Anagrams in a String", "https://leetcode.com/problems/find-all-anagrams-in-a-string/"],
     ["Isomorphic Strings", "https://leetcode.com/problems/isomorphic-strings/"],
   ],
 
@@ -456,160 +356,79 @@ const similarProblemSets = [
 
   // Day 24
   [
-    [
-      "Minimum Window Substring",
-      "https://leetcode.com/problems/minimum-window-substring/",
-    ],
-    [
-      "Find All Anagrams in a String",
-      "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
-    ],
-    [
-      "Permutation in String",
-      "https://leetcode.com/problems/permutation-in-string/",
-    ],
+    ["Minimum Window Substring", "https://leetcode.com/problems/minimum-window-substring/"],
+    ["Find All Anagrams in a String", "https://leetcode.com/problems/find-all-anagrams-in-a-string/"],
+    ["Permutation in String", "https://leetcode.com/problems/permutation-in-string/"],
   ],
 
   // Day 25
   [
     ["Linked List Cycle", "https://leetcode.com/problems/linked-list-cycle/"],
-    [
-      "Palindrome Linked List",
-      "https://leetcode.com/problems/palindrome-linked-list/",
-    ],
-    [
-      "Intersection of Two Linked Lists",
-      "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-    ],
+    ["Palindrome Linked List", "https://leetcode.com/problems/palindrome-linked-list/"],
+    ["Intersection of Two Linked Lists", "https://leetcode.com/problems/intersection-of-two-linked-lists/"],
   ],
 
   // Day 26
   [
-    [
-      "Reverse Linked List II",
-      "https://leetcode.com/problems/reverse-linked-list-ii/",
-    ],
-    [
-      "Palindrome Linked List",
-      "https://leetcode.com/problems/palindrome-linked-list/",
-    ],
-    [
-      "Reverse Nodes in k-Group",
-      "https://leetcode.com/problems/reverse-nodes-in-k-group/",
-    ],
+    ["Reverse Linked List II", "https://leetcode.com/problems/reverse-linked-list-ii/"],
+    ["Palindrome Linked List", "https://leetcode.com/problems/palindrome-linked-list/"],
+    ["Reverse Nodes in k-Group", "https://leetcode.com/problems/reverse-nodes-in-k-group/"],
   ],
 
   // Day 27
   [
     ["Happy Number", "https://leetcode.com/problems/happy-number/"],
-    [
-      "Find the Duplicate Number",
-      "https://leetcode.com/problems/find-the-duplicate-number/",
-    ],
-    [
-      "Intersection of Two Linked Lists",
-      "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-    ],
+    ["Find the Duplicate Number", "https://leetcode.com/problems/find-the-duplicate-number/"],
+    ["Intersection of Two Linked Lists", "https://leetcode.com/problems/intersection-of-two-linked-lists/"],
   ],
 
   // Day 28
   [
-    [
-      "Remove Linked List Elements",
-      "https://leetcode.com/problems/remove-linked-list-elements/",
-    ],
-    [
-      "Delete Node in a Linked List",
-      "https://leetcode.com/problems/delete-node-in-a-linked-list/",
-    ],
-    [
-      "Delete Middle Node",
-      "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
-    ],
+    ["Remove Linked List Elements", "https://leetcode.com/problems/remove-linked-list-elements/"],
+    ["Delete Node in a Linked List", "https://leetcode.com/problems/delete-node-in-a-linked-list/"],
+    ["Delete Middle Node", "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/"],
   ],
 
   // Day 29
   [
     ["Add Two Numbers", "https://leetcode.com/problems/add-two-numbers/"],
-    [
-      "Merge k Sorted Lists",
-      "https://leetcode.com/problems/merge-k-sorted-lists/",
-    ],
-    [
-      "Intersection of Two Linked Lists",
-      "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-    ],
+    ["Merge k Sorted Lists", "https://leetcode.com/problems/merge-k-sorted-lists/"],
+    ["Intersection of Two Linked Lists", "https://leetcode.com/problems/intersection-of-two-linked-lists/"],
   ],
 
   // Day 30
   [
     ["Min Stack", "https://leetcode.com/problems/min-stack/"],
-    [
-      "Evaluate Reverse Polish Notation",
-      "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
-    ],
+    ["Evaluate Reverse Polish Notation", "https://leetcode.com/problems/evaluate-reverse-polish-notation/"],
     ["Simplify Path", "https://leetcode.com/problems/simplify-path/"],
   ],
 
   // Day 31
   [
     ["Daily Temperatures", "https://leetcode.com/problems/daily-temperatures/"],
-    [
-      "Next Greater Element II",
-      "https://leetcode.com/problems/next-greater-element-ii/",
-    ],
-    [
-      "Largest Rectangle in Histogram",
-      "https://leetcode.com/problems/largest-rectangle-in-histogram/",
-    ],
+    ["Next Greater Element II", "https://leetcode.com/problems/next-greater-element-ii/"],
+    ["Largest Rectangle in Histogram", "https://leetcode.com/problems/largest-rectangle-in-histogram/"],
   ],
 
   // Day 32
   [
-    [
-      "Evaluate Reverse Polish Notation",
-      "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
-    ],
-    [
-      "Implement Queue using Stacks",
-      "https://leetcode.com/problems/implement-queue-using-stacks/",
-    ],
-    [
-      "Largest Rectangle in Histogram",
-      "https://leetcode.com/problems/largest-rectangle-in-histogram/",
-    ],
+    ["Evaluate Reverse Polish Notation", "https://leetcode.com/problems/evaluate-reverse-polish-notation/"],
+    ["Implement Queue using Stacks", "https://leetcode.com/problems/implement-queue-using-stacks/"],
+    ["Largest Rectangle in Histogram", "https://leetcode.com/problems/largest-rectangle-in-histogram/"],
   ],
 
   // Day 33
   [
-    [
-      "Implement Stack using Queues",
-      "https://leetcode.com/problems/implement-stack-using-queues/",
-    ],
-    [
-      "Design Circular Queue",
-      "https://leetcode.com/problems/design-circular-queue/",
-    ],
-    [
-      "Number of Recent Calls",
-      "https://leetcode.com/problems/number-of-recent-calls/",
-    ],
+    ["Implement Stack using Queues", "https://leetcode.com/problems/implement-stack-using-queues/"],
+    ["Design Circular Queue", "https://leetcode.com/problems/design-circular-queue/"],
+    ["Number of Recent Calls", "https://leetcode.com/problems/number-of-recent-calls/"],
   ],
 
   // Day 34
   [
-    [
-      "Moving Average from Data Stream",
-      "https://leetcode.com/problems/moving-average-from-data-stream/",
-    ],
-    [
-      "Design Circular Queue",
-      "https://leetcode.com/problems/design-circular-queue/",
-    ],
-    [
-      "Implement Stack using Queues",
-      "https://leetcode.com/problems/implement-stack-using-queues/",
-    ],
+    ["Moving Average from Data Stream", "https://leetcode.com/problems/moving-average-from-data-stream/"],
+    ["Design Circular Queue", "https://leetcode.com/problems/design-circular-queue/"],
+    ["Implement Stack using Queues", "https://leetcode.com/problems/implement-stack-using-queues/"],
   ],
 
   // Day 35
@@ -623,175 +442,97 @@ const similarProblemSets = [
   [
     ["Reverse String", "https://leetcode.com/problems/reverse-string/"],
     ["Sum of Digits", "https://www.geeksforgeeks.org/problems/sum-of-digits/1"],
-    [
-      "Palindrome String",
-      "https://www.geeksforgeeks.org/problems/palindrome-string/1",
-    ],
+    ["Palindrome String", "https://www.geeksforgeeks.org/problems/palindrome-string/1"],
   ],
 
   // Day 37
   [
     ["Combination Sum", "https://leetcode.com/problems/combination-sum/"],
     ["Subsets II", "https://leetcode.com/problems/subsets-ii/"],
-    [
-      "Letter Combinations of a Phone Number",
-      "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
-    ],
+    ["Letter Combinations of a Phone Number", "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"],
   ],
 
   // Day 38
   [
     ["Combination Sum", "https://leetcode.com/problems/combination-sum/"],
     ["Subsets", "https://leetcode.com/problems/subsets/"],
-    [
-      "Letter Combinations of a Phone Number",
-      "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
-    ],
+    ["Letter Combinations of a Phone Number", "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"],
   ],
 
   // Day 39
   [
     ["Combination Sum", "https://leetcode.com/problems/combination-sum/"],
     ["Subsets II", "https://leetcode.com/problems/subsets-ii/"],
-    [
-      "Palindrome Partitioning",
-      "https://leetcode.com/problems/palindrome-partitioning/",
-    ],
+    ["Palindrome Partitioning", "https://leetcode.com/problems/palindrome-partitioning/"],
   ],
 
   // Day 40
   [
-    [
-      "Search Insert Position",
-      "https://leetcode.com/problems/search-insert-position/",
-    ],
-    [
-      "Guess Number Higher or Lower",
-      "https://leetcode.com/problems/guess-number-higher-or-lower/",
-    ],
+    ["Search Insert Position", "https://leetcode.com/problems/search-insert-position/"],
+    ["Guess Number Higher or Lower", "https://leetcode.com/problems/guess-number-higher-or-lower/"],
     ["Sqrt(x)", "https://leetcode.com/problems/sqrtx/"],
   ],
 
   // Day 41
   [
-    [
-      "Search Insert Position",
-      "https://leetcode.com/problems/search-insert-position/",
-    ],
+    ["Search Insert Position", "https://leetcode.com/problems/search-insert-position/"],
     ["Find Peak Element", "https://leetcode.com/problems/find-peak-element/"],
-    [
-      "Search in Rotated Sorted Array",
-      "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-    ],
+    ["Search in Rotated Sorted Array", "https://leetcode.com/problems/search-in-rotated-sorted-array/"],
   ],
 
   // Day 42
   [
-    [
-      "Find Minimum in Rotated Sorted Array",
-      "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-    ],
+    ["Find Minimum in Rotated Sorted Array", "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"],
     ["Search a 2D Matrix", "https://leetcode.com/problems/search-a-2d-matrix/"],
-    [
-      "Search in Rotated Sorted Array II",
-      "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
-    ],
+    ["Search in Rotated Sorted Array II", "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/"],
   ],
 
   // Day 43
   [
-    [
-      "Capacity To Ship Packages",
-      "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
-    ],
-    [
-      "Split Array Largest Sum",
-      "https://leetcode.com/problems/split-array-largest-sum/",
-    ],
-    [
-      "Minimum Days to Make Bouquets",
-      "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
-    ],
+    ["Capacity To Ship Packages", "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/"],
+    ["Split Array Largest Sum", "https://leetcode.com/problems/split-array-largest-sum/"],
+    ["Minimum Days to Make Bouquets", "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/"],
   ],
 
   // Day 44
   [
-    [
-      "Search Insert Position",
-      "https://leetcode.com/problems/search-insert-position/",
-    ],
-    [
-      "Find Minimum in Rotated Sorted Array",
-      "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-    ],
-    [
-      "Koko Eating Bananas",
-      "https://leetcode.com/problems/koko-eating-bananas/",
-    ],
+    ["Search Insert Position", "https://leetcode.com/problems/search-insert-position/"],
+    ["Find Minimum in Rotated Sorted Array", "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"],
+    ["Koko Eating Bananas", "https://leetcode.com/problems/koko-eating-bananas/"],
   ],
 
   // Day 45
   [
     ["Invert Binary Tree", "https://leetcode.com/problems/invert-binary-tree/"],
     ["Same Tree", "https://leetcode.com/problems/same-tree/"],
-    [
-      "Balanced Binary Tree",
-      "https://leetcode.com/problems/balanced-binary-tree/",
-    ],
+    ["Balanced Binary Tree", "https://leetcode.com/problems/balanced-binary-tree/"],
   ],
 
   // Day 46
   [
-    [
-      "Preorder Traversal",
-      "https://leetcode.com/problems/binary-tree-preorder-traversal/",
-    ],
-    [
-      "Postorder Traversal",
-      "https://leetcode.com/problems/binary-tree-postorder-traversal/",
-    ],
-    [
-      "Level Order Traversal",
-      "https://leetcode.com/problems/binary-tree-level-order-traversal/",
-    ],
+    ["Preorder Traversal", "https://leetcode.com/problems/binary-tree-preorder-traversal/"],
+    ["Postorder Traversal", "https://leetcode.com/problems/binary-tree-postorder-traversal/"],
+    ["Level Order Traversal", "https://leetcode.com/problems/binary-tree-level-order-traversal/"],
   ],
 
   // Day 47
   [
     ["Symmetric Tree", "https://leetcode.com/problems/symmetric-tree/"],
-    [
-      "Balanced Binary Tree",
-      "https://leetcode.com/problems/balanced-binary-tree/",
-    ],
-    [
-      "Diameter of Binary Tree",
-      "https://leetcode.com/problems/diameter-of-binary-tree/",
-    ],
+    ["Balanced Binary Tree", "https://leetcode.com/problems/balanced-binary-tree/"],
+    ["Diameter of Binary Tree", "https://leetcode.com/problems/diameter-of-binary-tree/"],
   ],
 
   // Day 48
   [
     ["Path Sum", "https://leetcode.com/problems/path-sum/"],
-    [
-      "Lowest Common Ancestor",
-      "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
-    ],
-    [
-      "Diameter of Binary Tree",
-      "https://leetcode.com/problems/diameter-of-binary-tree/",
-    ],
+    ["Lowest Common Ancestor", "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"],
+    ["Diameter of Binary Tree", "https://leetcode.com/problems/diameter-of-binary-tree/"],
   ],
 
   // Day 49
   [
-    [
-      "Find if Path Exists in Graph",
-      "https://leetcode.com/problems/find-if-path-exists-in-graph/",
-    ],
-    [
-      "Number of Provinces",
-      "https://leetcode.com/problems/number-of-provinces/",
-    ],
+    ["Find if Path Exists in Graph", "https://leetcode.com/problems/find-if-path-exists-in-graph/"],
+    ["Number of Provinces", "https://leetcode.com/problems/number-of-provinces/"],
     ["Clone Graph", "https://leetcode.com/problems/clone-graph/"],
   ],
 
@@ -802,12 +543,14 @@ const similarProblemSets = [
     ["01 Matrix", "https://leetcode.com/problems/01-matrix/"],
   ],
 ];
-
 export const PHASES = phaseInfo.map((p, i) => ({
   id: i + 1,
   title: p[0],
   range: `Days ${p[1]}–${p[2]}`,
-  days: Array.from({ length: p[2] - p[1] + 1 }, (_, j) => p[1] + j),
+  days: Array.from(
+    { length: p[2] - p[1] + 1 },
+    (_, j) => p[1] + j
+  ),
   description: `Practice core ${p[0].toLowerCase()} patterns.`,
 }));
 
